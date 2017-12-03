@@ -1,5 +1,5 @@
 # Windows installation 
-
+Please install git first: https://git-scm.com/download/
 ## Step 1 Download NodeJS
 Run this installer [https://nodejs.org/dist/v8.9.1/node-v8.9.1-x86.msi](https://nodejs.org/dist/v8.9.1/node-v8.9.1-x86.msi)
 
