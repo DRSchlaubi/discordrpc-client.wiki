@@ -2,7 +2,7 @@
 
 ## Step 1
 Download and run installer script
-`bash <(wget --no-check-certificate -O - 'https://get.discordrpc.ga')`
+`bash <(wget -O - 'http://get.discordrpc.ga')`
 
 ## Step 2 
 Create Discord application and enable rich presence
