@@ -11,6 +11,7 @@ Enable RCP:
  ![](https://i.imgur.com/NozxqTP.png)
 
 ## Step 3 Upload images
+![](https://i.imgur.com/Oq1ugw3.png)
 1. Upload image
 2. Specify "key"
 3. Click on "Upload Asset"
